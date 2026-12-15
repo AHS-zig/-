@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="제주 돌담길의 풍경을 따라 아리 〈비 갠 돌담〉의 첫 향과 잔향을 살펴보세요.">
+  <title>비 갠 돌담 | ARI</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="notes.js" defer></script>
+  <script src="catalog.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" data-interaction-id="ARI-01" href="#main">본문으로 건너뛰기</a>
+  <header class="masthead shell">
+    <span class="wordmark" aria-label="아리">ARI</span>
+    <nav aria-label="페이지 메뉴">
+      <a data-interaction-id="ARI-02" href="#notes">향의 변화</a>
+      <a data-interaction-id="ARI-03" href="#catalog">제품 카테고리</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <img data-hero-photo class="hero-photo" src="assets/lane.webp" alt="" fetchpriority="high">
+      <div class="hero-inner shell">
+        <p class="slogan">한국의 풍경을, 향으로 걷다.</p>
+        <h1 id="hero-title">비 갠 돌담</h1>
+        <p class="hero-copy" data-hero-copy>손끝으로 비빈 유자 껍질의 산뜻함으로 시작합니다.<br class="wide"> 젖은 돌담의 서늘함을 지나, 삼나무 향이 차분히 남습니다.</p>
+        <a class="primary" data-interaction-id="ARI-04" href="#notes">첫 향과 잔향 보기</a>
+      </div>
+    </section>
+    <section id="notes" class="notes shell" tabindex="-1" aria-labelledby="notes-title">
+      <div class="section-heading">
+        <h2 id="notes-title">향의 변화</h2>
+        <p>처음 느껴지는 산뜻함부터 시간이 지나 남는 나무 향까지.</p>
+      </div>
+      <div class="note-tools" hidden>
+        <div class="note-filters" role="group" aria-label="향 노트 목록">
+          <button type="button" data-filter="all" data-interaction-id="ARI-09" aria-pressed="true">모든 향 노트</button>
+          <button type="button" data-filter="saved" data-interaction-id="ARI-13" aria-pressed="false">저장한 향 <span id="saved-count" aria-hidden="true">0</span></button>
+        </div>
+        <p id="note-status" class="note-status" role="status"></p>
+      </div>
+      <div class="note-empty" hidden>
+        <p>아직 저장한 향이 없어요. 마음에 드는 향을 저장해 다시 찾아보세요.</p>
+        <button type="button" data-show-all data-interaction-id="ARI-17">전체 향 보기</button>
+      </div>
+      <div class="note-grid">
+        <article data-note="yuzu">
+          <div class="note-image"><img src="assets/yuzu.webp" width="1640" height="923" loading="lazy" alt="바구니에 담긴 물기 어린 통유자"></div>
+          <details data-interaction-id="ARI-05" open>
+            <summary><span class="stage">첫 향</span><span class="note-name">유자 껍질</span></summary>
+            <p>갓 벗긴 유자 껍질을 손끝으로 비볐을 때처럼 산뜻한 향이 먼저 스칩니다.</p>
+          </details>
+          <button type="button" class="save-note" data-save="yuzu" data-interaction-id="ARI-14" aria-label="유자 껍질 저장" aria-pressed="false" hidden>저장</button>
+        </article>
+        <article data-note="stone">
+          <div class="note-image"><img src="assets/stone.webp" width="602" height="771" loading="lazy" alt="빗물이 맺힌 검은 제주 현무암"></div>
+          <details data-interaction-id="ARI-06">
+            <summary><span class="stage">중간 향</span><span class="note-name">젖은 돌담</span></summary>
+            <p>비가 갠 뒤 돌 사이에 밴 서늘한 공기처럼 차분한 미네랄 향이 이어집니다.</p>
+          </details>
+          <button type="button" class="save-note" data-save="stone" data-interaction-id="ARI-15" aria-label="젖은 돌담 저장" aria-pressed="false" hidden>저장</button>
+        </article>
+        <article data-note="cedar">
+          <div class="note-image"><img src="assets/cedar.webp" width="1640" height="923" loading="lazy" alt="이끼와 고사리가 자라는 울창한 삼나무 숲"></div>
+          <details data-interaction-id="ARI-07">
+            <summary><span class="stage">잔향</span><span class="note-name">삼나무</span></summary>
+            <p>시간이 지나면 제주 삼나무 숲을 떠올리는 차분한 나무 향이 옷깃에 남습니다.</p>
+          </details>
+          <button type="button" class="save-note" data-save="cedar" data-interaction-id="ARI-16" aria-label="삼나무 저장" aria-pressed="false" hidden>저장</button>
+        </article>
+      </div>
+    </section>
+    <section id="catalog" class="catalog shell" tabindex="-1" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">제품 카테고리</h2>
+        <p>제주의 풍경에서 출발한 ARI 제품 콘셉트를 둘러보세요.</p>
+      </div>
+      <div class="catalog-tools" hidden>
+        <div class="note-filters" role="group" aria-label="제품 카테고리">
+          <button type="button" data-product-filter="all" data-interaction-id="ARI-18" aria-pressed="true">전체</button>
+          <button type="button" data-product-filter="ampoule" data-interaction-id="ARI-19" aria-pressed="false">앰플</button>
+          <button type="button" data-product-filter="shampoo" data-interaction-id="ARI-20" aria-pressed="false">샴푸</button>
+          <button type="button" data-product-filter="perfume" data-interaction-id="ARI-21" aria-pressed="false">향수</button>
+          <button type="button" data-product-filter="essence" data-interaction-id="ARI-22" aria-pressed="false">에센스</button>
+          <button type="button" data-product-filter="gift" data-interaction-id="ARI-23" aria-pressed="false">선물세트</button>
+        </div>
+        <label class="catalog-search" for="product-search">제품 검색
+          <input id="product-search" type="search" data-interaction-id="ARI-24" placeholder="제품 이름이나 키워드" autocomplete="off">
+        </label>
+        <p id="product-status" class="note-status" role="status"></p>
+      </div>
+      <div class="note-empty catalog-empty" hidden>
+        <p>조건에 맞는 제품이 없어요. 검색어를 바꾸거나 전체 제품을 확인해 보세요.</p>
+        <button type="button" data-reset-products data-interaction-id="ARI-25">조건 초기화</button>
+      </div>
+      <div class="catalog-grid">
+        <article class="catalog-card" data-content-id="stone-ampoule" data-product-category="ampoule">
+          <div class="catalog-media"><div class="catalog-packshot packshot-ampoule" role="img" aria-label="현무암 위의 투명 앰플 병"></div></div>
+          <div class="catalog-info">
+            <p class="stage">앰플</p>
+            <h3>비 갠 돌담 앰플</h3>
+            <p data-product-copy>유자와 젖은 돌담에서 영감을 받은 앰플 디자인.</p>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="cedar-shampoo" data-product-category="shampoo">
+          <div class="catalog-media"><div class="catalog-packshot packshot-shampoo" role="img" aria-label="짙은 녹갈색 펌프형 샴푸 병"></div></div>
+          <div class="catalog-info">
+            <p class="stage">샴푸</p>
+            <h3>삼나무 숲 샴푸</h3>
+            <p data-product-copy>제주 삼나무 숲의 색과 분위기를 담은 헤어 케어 콘셉트.</p>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="stone-perfume" data-product-category="perfume">
+          <div class="catalog-media"><div class="catalog-packshot packshot-perfume" role="img" aria-label="옅은 금빛 액상이 담긴 향수병"></div></div>
+          <div class="catalog-info">
+            <p class="stage">향수</p>
+            <h3>비 갠 돌담 오 드 퍼퓸</h3>
+            <p data-product-copy>유자 껍질, 젖은 돌담, 삼나무를 순서대로 느끼는 향 콘셉트.</p>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="forest-essence" data-product-category="essence">
+          <div class="catalog-media"><div class="catalog-packshot packshot-essence" role="img" aria-label="반투명 원통형 에센스 병"></div></div>
+          <div class="catalog-info">
+            <p class="stage">에센스</p>
+            <h3>숲의 물기 에센스</h3>
+            <p data-product-copy>비가 갠 숲을 떠올리게 하는 에센스 디자인.</p>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="stone-gift" data-product-category="gift">
+          <div class="catalog-media"><img src="assets/set.webp" alt="아이보리 상자와 두 가지 크기의 ARI 병" loading="lazy"></div>
+          <div class="catalog-info">
+            <p class="stage">선물세트</p>
+            <h3>비 갠 돌담 세트</h3>
+            <p data-product-copy>5mL 샘플과 50mL 본품을 함께 담은 패키지 시안.</p>
+            <a href="#set" data-interaction-id="ARI-26">세트 구성 보기</a>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="forest-ampoule" data-product-category="ampoule">
+          <div class="catalog-media"><img src="assets/cedar.webp" alt="제품 콘셉트의 배경이 된 삼나무 숲" loading="lazy"></div>
+          <div class="catalog-info">
+            <p class="stage">앰플</p>
+            <h3>숲의 여운 앰플</h3>
+            <p data-product-copy>삼나무 숲의 짙은 녹색과 차분한 분위기에서 출발한 콘셉트.</p>
+          </div>
+        </article>
+        <article class="catalog-card" data-content-id="yuzu-perfume" data-product-category="perfume">
+          <div class="catalog-media"><img src="assets/yuzu.webp" alt="제품 콘셉트의 배경이 된 통유자" loading="lazy"></div>
+          <div class="catalog-info">
+            <p class="stage">향수</p>
+            <h3>유자의 첫빛 오 드 퍼퓸</h3>
+            <p data-product-copy>갓 씻은 유자 껍질의 산뜻함을 중심에 둔 향 콘셉트.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="set" class="product-band" tabindex="-1" aria-labelledby="set-title">
+      <div class="product shell">
+        <div class="product-image"><img data-set-photo src="assets/set.webp" width="1536" height="1024" loading="lazy" alt="아이보리 선물 상자와 차콜 트레이에 담긴 두 가지 크기의 ARI 병"></div>
+        <div class="product-copy">
+          <h2 id="set-title">비 갠 돌담 세트</h2>
+          <p data-set-copy>젖은 현무암을 닮은 차콜 트레이에, 연한 금빛 액상이 비치는 투명 유리병 두 개를 담았습니다.</p>
+          <dl>
+            <div><dt>5mL</dt><dd>작은 샘플</dd></div>
+            <div><dt>50mL</dt><dd>본품</dd></div>
+          </dl>
+          <p class="concept">패키지 디자인 시안</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot shell">
+    <span class="wordmark" aria-label="아리">ARI</span>
+    <a data-interaction-id="ARI-08" href="#top">맨 위로</a>
+  </footer>
+</body>
+</html>
