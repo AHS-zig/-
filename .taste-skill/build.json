@@ -1,0 +1,11 @@
+{
+ "page": "payday-taste.html",
+ "url": null,
+ "root": null,
+ "kind": "software",
+ "category": "월급 관리",
+ "primary": "생활비 계산하기",
+ "rounds": 3,
+ "start": "2026-12-16T07:49:23.872Z",
+ "by": "gate.mjs --start"
+}
