@@ -6,6 +6,7 @@
   <meta name="description" content="제주 돌담길의 풍경을 따라 아리 〈비 갠 돌담〉의 첫 향과 잔향을 살펴보세요.">
   <title>비 갠 돌담 | ARI</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="hero.js" defer></script>
   <script src="notes.js" defer></script>
   <script src="catalog.js" defer></script>
 </head>
@@ -21,10 +22,18 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <img data-hero-photo class="hero-photo" src="assets/lane.webp" alt="" fetchpriority="high">
+      <div class="hero-variant-picker" role="group" aria-label="첫 화면 시안 선택">
+        <button type="button" data-hero-variant="a" aria-pressed="true">A · 돌담길</button>
+        <button type="button" data-hero-variant="b" aria-pressed="false">B · 선물세트</button>
+      </div>
       <div class="hero-inner shell">
         <p class="slogan">한국의 풍경을, 향으로 걷다.</p>
-        <h1 id="hero-title">비 갠 돌담</h1>
-        <p class="hero-copy" data-hero-copy>손끝으로 비빈 유자 껍질의 산뜻함으로 시작합니다.<br class="wide"> 젖은 돌담의 서늘함을 지나, 삼나무 향이 차분히 남습니다.</p>
+        <h1 id="hero-title" data-hero-title>비 갠 돌담</h1>
+        <p class="hero-copy" data-hero-copy>손끝으로 비빈 유자 껍질의 산뜻함으로 시작합니다. 젖은 돌담의 서늘함을 지나, 삼나무 향이 차분히 남습니다.</p>
+        <dl class="hero-sizes" data-hero-sizes hidden aria-label="선물세트 구성">
+          <div><dt>5mL</dt><dd>작은 샘플</dd></div>
+          <div><dt>50mL</dt><dd>본품</dd></div>
+        </dl>
         <a class="primary" data-interaction-id="ARI-04" href="#notes">첫 향과 잔향 보기</a>
       </div>
     </section>
